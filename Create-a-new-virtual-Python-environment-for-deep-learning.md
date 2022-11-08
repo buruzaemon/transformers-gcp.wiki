@@ -30,7 +30,7 @@
 
     `pip install pyannote.audio transformers datasets evaluate accelerate`
 
-5. Lastly, we will install OpenAI's [`whisper`]() library.
+5. Lastly, we will install OpenAI's [`whisper`](https://github.com/openai/whisper) library.
 
     `pip install git+https://github.com/openai/whisper.git`
 
