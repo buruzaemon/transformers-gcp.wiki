@@ -2,21 +2,7 @@
 
 1. Create a new `conda` environment based on Python 3.8. We will also install some other goodies so that we can run JupyterLab without seeing errors for [`Error displaying widget: model not found`](https://discourse.jupyter.org/t/error-displaying-widget-model-not-found-how-to-fix-this/11886):
 
-    <pre>conda create -n transformers-py38 python=3.8         ¥
-                                     setuptools         ¥
-                                     wheel              ¥
-                                     ipywidgets         ¥
-                                     ipykernel          ¥
-                                     jupyterlab         ¥
-                                     jupyterlab_widgets ¥
-                                     matplotlib         ¥
-                                     numpy              ¥
-                                     scipy              ¥
-                                     scikit-learn       ¥
-                                     pandas             ¥
-                                     ipympl             ¥
-                                     jinja2=3.0.3       ¥
-                                     nbconvert=6.4.4</pre>
+    <pre>conda create -n transformers-py38 python=3.8 setuptools wheel ipywidgets ipykernel jupyterlab jupyterlab_widgets matplotlib numpy scipy scikit-learn pandas ipympl jinja2=3.0.3 nbconvert=6.4.4</pre>
 
 2. Activate your newly-created `conda` environment:
 
