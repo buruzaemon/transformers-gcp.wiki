@@ -25,7 +25,7 @@
     `pip install git+https://github.com/openai/whisper.git`
 
 
-### `whisper` and `ffmpeg`
+## `whisper` and `ffmpeg`
 
 `whisper` depends upon the Python library `ffmpeg-python', which in turn relies on the cli `ffmpeg`. 
 
