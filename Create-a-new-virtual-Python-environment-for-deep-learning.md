@@ -1,6 +1,6 @@
 ## Create a Python 3.8 environment with `conda`
 
-1. Create a new `conda` environment based on Python 3.8; install some other goodies, too:
+1. Create a new `conda` environment based on Python 3.8. We will also install some other goodies so that we can run JupyterLab without seeing errors for [`Error displaying widget: model not found`](https://discourse.jupyter.org/t/error-displaying-widget-model-not-found-how-to-fix-this/11886):
 
     <pre>conda create -n transformers-py38 python=3.8         ¥
                                      setuptools         ¥
