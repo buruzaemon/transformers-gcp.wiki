@@ -3,8 +3,8 @@
 1. yes.
 
     <pre>conda create -n transformers-py38 python=3.8     ¥
-                                       setuptools         ¥
-                                       wheel              ¥
+    setuptools         ¥
+    wheel              ¥
                                        ipywidgets         ¥
                                        ipykernel          ¥
                                        jupyterlab         ¥
