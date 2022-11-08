@@ -1,4 +1,4 @@
-## Install NVIDIA drivers in your new Virtual Machine instance
+## Install NVIDIA drivers in your VM instance
 
 1. If you haven't already done so, go to Compute Engine > VM instances, and start up your virtual machine instance.
 2. Open up a new SSH shell. In the shell, you will see the following message:
