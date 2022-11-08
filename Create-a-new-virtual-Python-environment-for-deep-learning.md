@@ -26,6 +26,6 @@
 
     `conda install pytorch=1.11.0 torchvision=0.12.0 torchaudio=0.11.0 -c pytorch`
 
-4. Use `pip` next to install `pyannote.audio`. We'll also install the goodies for Transformers on Hugging Face .
+4. Use `pip` next to install [`pyannote.audio`](https://github.com/pyannote/pyannote-audio). We'll also install the goodies for Transformers on [Hugging Face ...](https://huggingface.co/).
 
     `pip install pyannote.audio transformers datasets evaluate accelerate`
