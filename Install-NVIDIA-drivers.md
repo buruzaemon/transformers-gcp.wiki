@@ -31,5 +31,5 @@ The NVIDIA driver install appears to wait for any such `apt` locks to be release
 
 4. Per the instructions in the login message in your SSH shell, execute:
 
-    <code>sudo /opt/deeplearning/install-driver.sh</code>
+    `sudo /opt/deeplearning/install-driver.sh`
 
