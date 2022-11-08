@@ -11,7 +11,7 @@
    * Number of GPUs: 1
 8. Machine type: n1-standard-8 (8 vCPU, 30 GB memory); 30 GB for whisper!
 9. Boot disk
-   * In order to have the NVIDAI CUDA stack installed for us, click CHANGE to switch boot disk to 
+   * In order to install the NVIDIA CUDA, click CHANGE to switch boot disk to 
       1. Operating System: Deep Learning on Linux
       2. Version: Debian 10 based Deep Learning VM (with Intel MK) M99; Base CUDA 11.3, Deep Learning VM with CUDA 11.3 preinstalled
       3. Boot disk type: Balanced persistent disk
