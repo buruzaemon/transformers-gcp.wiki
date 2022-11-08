@@ -1,4 +1,4 @@
-## Install NVIDIA drivers
+## Install NVIDIA drivers in your new Virtual Machine instance
         #  lock issues: https://itsfoss.com/could-not-get-lock-error/
 	? ps aux | grep -i apt
     1. https://cloud.google.com/compute/docs/gpus/install-drivers-gpu
