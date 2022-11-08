@@ -5,7 +5,6 @@
 
 > ======================================
 > Welcome to the Google Deep Learning VM
-> ======================================
 >
 > Version: common-cu113.m99
 > Based on: Debian GNU/Linux 10 (buster) (GNU/Linux 4.19.0-22-cloud-amd64 x86_64\n)
