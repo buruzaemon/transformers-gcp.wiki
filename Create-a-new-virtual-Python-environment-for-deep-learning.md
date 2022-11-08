@@ -2,18 +2,18 @@
 
 1. yes.
 
-    <pre>conda create -n transformers-py38 python=3.8       ¥
+    <pre>conda create -n transformers-py38 python=3.8         ¥
                                      setuptools         ¥
-    wheel              ¥
-                                       ipywidgets         ¥
-                                       ipykernel          ¥
-                                       jupyterlab         ¥
-                                       jupyterlab_widgets ¥
-                                       matplotlib         ¥
-                                       numpy              ¥
-                                       scipy              ¥
-                                       scikit-learn       ¥
-                                       pandas             ¥
-                                       ipympl             ¥
-                                       jinja2=3.0.3       ¥
-                                       nbconvert=6.4.4</pre>
+                                     wheel              ¥
+                                     ipywidgets         ¥
+                                     ipykernel          ¥
+                                     jupyterlab         ¥
+                                     jupyterlab_widgets ¥
+                                     matplotlib         ¥
+                                     numpy              ¥
+                                     scipy              ¥
+                                     scikit-learn       ¥
+                                     pandas             ¥
+                                     ipympl             ¥
+                                     jinja2=3.0.3       ¥
+                                     nbconvert=6.4.4</pre>
