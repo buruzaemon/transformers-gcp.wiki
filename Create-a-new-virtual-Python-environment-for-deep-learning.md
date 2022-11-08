@@ -23,3 +23,7 @@
     `conda activate transformers-py38`
 
 3. Next, do this.
+
+    `conda install pytorch=1.11.0 torchvision=0.12.0 torchaudio=0.11.0 -c pytorch`
+
+
