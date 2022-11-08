@@ -26,7 +26,7 @@
 
     `conda install pytorch=1.11.0 torchvision=0.12.0 torchaudio=0.11.0 -c pytorch`
 
-    Check that the `pytorch` version installed is CUDA-enabled (you should see version like `py3.8_cuda11.5_cudnn8.3.2_0`).
+    Check that the `pytorch` version installed is CUDA-enabled (you should see a build string like `py3.8_cuda11.5_cudnn8.3.2_0`).
 
     If this is not the case, this may be because the NVIDIA driver was not installed correctly and thus the CPU version of `pytorch` gets installed. Check your NVIDIA driver installation, and re-install if needed.
 
