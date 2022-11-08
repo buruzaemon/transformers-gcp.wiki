@@ -3,9 +3,11 @@
 1. If you haven't already done so, go to Compute Engine > VM instances, and start up your virtual machine instance.
 2. Open up a new SSH shell. In the shell, you will see the 
 
+<pre>
 ======================================
 Welcome to the Google Deep Learning VM
 ======================================
+</pre>
 
 Version: common-cu113.m99
 Based on: Debian GNU/Linux 10 (buster) (GNU/Linux 4.19.0-22-cloud-amd64 x86_64\n)
