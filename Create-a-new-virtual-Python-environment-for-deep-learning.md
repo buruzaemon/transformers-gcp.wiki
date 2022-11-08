@@ -39,3 +39,6 @@
     `pip install git+https://github.com/openai/whisper.git`
 
 
+### `whisper` and `ffmpeg`
+
+blah.
