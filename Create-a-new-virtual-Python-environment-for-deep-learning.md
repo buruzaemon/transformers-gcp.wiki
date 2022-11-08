@@ -29,3 +29,9 @@
 4. Use `pip` next to install [`pyannote.audio`](https://github.com/pyannote/pyannote-audio). We'll also install the goodies for Transformers on [Hugging Face ...](https://huggingface.co/).
 
     `pip install pyannote.audio transformers datasets evaluate accelerate`
+
+5. Lastly, we will install OpenAI's [`whisper`]() library.
+
+    `pip install git+https://github.com/openai/whisper.git`
+
+
