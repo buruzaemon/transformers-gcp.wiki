@@ -1,6 +1,6 @@
 ## Create a Python 3.8 environment with `conda`
 
-1. yes.
+1. first, do this.
 
     <pre>conda create -n transformers-py38 python=3.8         ¥
                                      setuptools         ¥
@@ -17,3 +17,9 @@
                                      ipympl             ¥
                                      jinja2=3.0.3       ¥
                                      nbconvert=6.4.4</pre>
+
+2. Activate your newly-created `conda` environment.
+
+    `conda activate transformers-py38`
+
+3. Next, do this.
