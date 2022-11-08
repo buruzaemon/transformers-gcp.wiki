@@ -16,7 +16,7 @@
       2. Version: Debian 10 based Deep Learning VM (with Intel MK) M99; Base CUDA 11.3, Deep Learning VM with CUDA 11.3 preinstalled
       3. Boot disk type: Balanced persistent disk
       4. Size (GB): let's raise size to 100 GB
-10. Firewall:
+10. Firewall
    * Allow HTTP traffic
    * Allow HTTPS traffic
 11. Click the CREATE button!
