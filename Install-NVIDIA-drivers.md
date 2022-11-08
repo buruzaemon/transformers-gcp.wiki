@@ -22,14 +22,14 @@ Linux instance-1 4.19.0-22-cloud-amd64 #1 SMP Debian 4.19.260-1 (2022-09-29) x86
 ...
 </pre>
 
-1. BEFORE ANY FURTHER ACTIONS, please check to see if anything / any other user has got a lock on `apt`.
+3. BEFORE ANY FURTHER ACTIONS, please check to see if anything / any other user has got a lock on `apt`.
 
-    ps aux | grep -i apt
+    `ps aux | grep -i apt`
 
 The NVIDIA driver install appears to wait for any such `apt` locks to be released, but I have found that if, say root user is doing some automatically scheduled update using `apt` when you are trying to install the NVIDIA driver, the whole installation will likely fail. Please see this blogpost, [How to Fix ‘E: Could not get lock /var/lib/dpkg/lock’ Error in Ubuntu Linux](https://itsfoss.com/could-not-get-lock-error/).
 
 
-1. Per the instructions in the login message in your SSH shell, execute:
+4. Per the instructions in the login message in your SSH shell, execute:
 
-    sudo /opt/deeplearning/install-driver.sh
+    <code>sudo /opt/deeplearning/install-driver.sh</code>
 
