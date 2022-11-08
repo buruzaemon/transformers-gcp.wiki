@@ -45,6 +45,6 @@
 
 When using `whisper`, you may see ugly errors like:
 
-> RuntimeError: Failed to load audio: ffmpeg: error while loading shared libraries: libopenh264.so.5: cannot open shared object file: No such file or directory
+> `RuntimeError: Failed to load audio: ffmpeg: error while loading shared libraries: libopenh264.so.5: cannot open shared object file: No such file or directory`
 
-??
+To solve this, you need to create a soft link to the actual `/opt/conda/envs/transformers-py38/lib/libopenh264.so.2.1.1`.
