@@ -17,9 +17,10 @@
       3. Boot disk type: Balanced persistent disk
       4. Size (GB): let's raise size to 100 GB
 10. Firewall
+   * In order to install the NVIDIA CUDA, click CHANGE to switch boot disk to 
    * Allow HTTP traffic
    * Allow HTTPS traffic
-11. Click the CREATE button!
+11. Click the CREATE button
 
 ## Install NVIDIA drivers
         #  lock issues: https://itsfoss.com/could-not-get-lock-error/
