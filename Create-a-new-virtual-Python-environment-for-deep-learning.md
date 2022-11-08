@@ -41,4 +41,10 @@
 
 ### `whisper` and `ffmpeg`
 
-blah.
+`whisper` depends upon the Python library `ffmpeg-python', which in turn relies on the cli `ffmpeg`. 
+
+When using `whisper`, you may see ugly errors like:
+
+> RuntimeError: Failed to load audio: ffmpeg: error while loading shared libraries: libopenh264.so.5: cannot open shared object file: No such file or directory
+
+??
