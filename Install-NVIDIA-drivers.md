@@ -22,7 +22,7 @@ Linux instance-1 4.19.0-22-cloud-amd64 #1 SMP Debian 4.19.260-1 (2022-09-29) x86
 ...
 </pre>
 
-3. BEFORE ANY FURTHER ACTIONS, please check to see if anything / any other user has got a lock on `apt`.
+3. BEFORE ANY FURTHER ACTIONS, please check to make sure no other process / user has got a lock on `apt`.
 
     `ps aux | grep -i apt`
 
