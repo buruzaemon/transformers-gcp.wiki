@@ -7,7 +7,6 @@
 ======================================
 Welcome to the Google Deep Learning VM
 ======================================
-</pre>
 
 Version: common-cu113.m99
 Based on: Debian GNU/Linux 10 (buster) (GNU/Linux 4.19.0-22-cloud-amd64 x86_64\n)
@@ -20,14 +19,9 @@ Resources:
 To reinstall Nvidia driver (if needed) run:
 sudo /opt/deeplearning/install-driver.sh
 Linux instance-1 4.19.0-22-cloud-amd64 #1 SMP Debian 4.19.260-1 (2022-09-29) x86_64
+...
+</pre>
 
-The programs included with the Debian GNU/Linux system are free software;
-the exact distribution terms for each program are described in the
-individual files in /usr/share/doc/*/copyright.
-
-Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
-permitted by applicable law.
-Last login: ??? from ???
 
 
 
