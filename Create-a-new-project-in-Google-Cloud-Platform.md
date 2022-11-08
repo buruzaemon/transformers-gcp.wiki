@@ -1,4 +1,4 @@
-## Create a new project
+## Create a new project for deep learning
 
 1. Create New Project
     * Go to the Manage resources page in Google Cloud console
