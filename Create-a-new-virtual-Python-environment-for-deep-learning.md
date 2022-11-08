@@ -1,3 +1,19 @@
-# hello
+## Create a Python 3.8 environment with `conda`
 
-good-bye.
+1. yes.
+
+    `conda create -n transformers-py38 python=3.8 ¥
+                                       setuptools ¥
+                                       wheel ¥
+                                       ipywidgets ¥
+                                       ipykernel ¥
+                                       jupyterlab ¥
+                                       jupyterlab_widgets ¥
+                                       matplotlib ¥
+                                       numpy ¥
+                                       scipy ¥
+                                       scikit-learn ¥
+                                       pandas ¥
+                                       ipympl ¥
+                                       jinja2=3.0.3 ¥
+                                       nbconvert=6.4.4`
