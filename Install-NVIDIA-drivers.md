@@ -26,7 +26,7 @@ Linux instance-1 4.19.0-22-cloud-amd64 #1 SMP Debian 4.19.260-1 (2022-09-29) x86
 
     `ps aux | grep -i apt`
 
-The NVIDIA driver install appears to wait for any such `apt` locks to be released, but I have found that if, say root user is doing some automatically scheduled update using `apt` when you are trying to install the NVIDIA driver, the whole installation will likely fail. Please see this blogpost, [How to Fix ‘E: Could not get lock /var/lib/dpkg/lock’ Error in Ubuntu Linux](https://itsfoss.com/could-not-get-lock-error/).
+The NVIDIA driver install appears to wait for any such `apt` locks to be released, but I have found that if, say, root user is doing some automatically scheduled update using `apt` when you are trying to install the NVIDIA driver, then the whole installation will likely fail. Please see this blogpost, [How to Fix ‘E: Could not get lock /var/lib/dpkg/lock’ Error in Ubuntu Linux](https://itsfoss.com/could-not-get-lock-error/).
 
 
 4. Per the instructions in the login message in your SSH shell, execute:
