@@ -5,18 +5,18 @@
 3. Enter appropriate values for
    * Name
    * Labels
-   * Region ... us-central1 (Iowa), because it is energy efficient?
-   * Zone ... us-central1-a, because this Zone is in us-central1?
+   * Region ... us-east1 (Moncks Corner, South Carolina, North America), because it has V100s available
+   * Zone ... us-east1-c 
    * Machine configuration: GPU
-      * GPU type: NVIDIA Tesla T4
+      * GPU type: NVIDIA V100
       * Number of GPUs: 1
-   * Machine type: n1-standard-8 (8 vCPU, 30 GB memory); 30 GB for whisper!
+   * Machine type: n1-highmem-8 (8 vCPU, 52 GB memory)
    * Boot disk
       * In order to install the NVIDIA CUDA, click CHANGE to switch boot disk to 
          1. Operating System: Deep Learning on Linux
-         2. Version: Debian 10 based Deep Learning VM (with Intel MK) M99; Base CUDA 11.3, Deep Learning VM with CUDA 11.3 preinstalled
+         2. Version: Deep Learning VM with CUDA 11.3 M110 (Debian 10, Python 3.7 with CUDA 11.3 preinstalled)
          3. Boot disk type: Balanced persistent disk
-         4. Size (GB): let's raise size to 100 GB
+         4. Size (GB): let's raise size to 245 GB
    * Firewall
      * Allow HTTP traffic
      * Allow HTTPS traffic
