@@ -30,4 +30,4 @@
 
 At this point, you will have a brand-new project on GCP. 
 
-The next step is create a new Virtual Machine for deep learning under the Compute Engine service we just enabled.``````
+The next step is create a new Virtual Machine for deep learning under the Compute Engine service we just enabled.
