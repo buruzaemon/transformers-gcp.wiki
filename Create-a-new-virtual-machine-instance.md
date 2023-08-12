@@ -16,7 +16,7 @@
          1. Operating System: Deep Learning on Linux
          2. Version: Deep Learning VM with CUDA 11.3 M110 (Debian 10, Python 3.7 with CUDA 11.3 preinstalled)
          3. Boot disk type: Balanced persistent disk
-         4. Size (GB): let's raise size to 245 GB
+         4. Size (GB): let's raise size to 245 GB (under the maximum 500GB limit)
    * Firewall
      * Allow HTTP traffic
      * Allow HTTPS traffic
