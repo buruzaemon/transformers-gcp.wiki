@@ -5,7 +5,7 @@
 3. Enter appropriate values for
    * Name
    * Labels
-   * Region ... us-east1 (Moncks Corner, South Carolina, North America), because it has V100s available
+   * Region ... us-east1 (South Carolina), because it has V100s available
    * Zone ... us-east1-c 
    * Machine configuration: GPU
       * GPU type: NVIDIA V100
@@ -21,3 +21,6 @@
      * Allow HTTP traffic
      * Allow HTTPS traffic
 4. Click the CREATE button
+
+
+NOTE that you might want to create another virtual machine instance in a completely different region and timezone, just in case. For example, a 2nd VM might be in region asia-east1 (Taiwan), zone asia-east1-c if you want to continue using a V100 GPU.
